@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ห้องเรียนเคมี AI</title>
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+
+    <script src="https://sf-cdn.coze.com/obj/unpkg-va/flow-platform/chat-app-sdk/1.2.0-beta.6/libs/oversea/index.js"></script>
+    
+    <script>
+        function initCozeBot() {
+            new CozeWebSDK.WebChatClient({
+                config: {
+                    // 🔴 สำคัญ: เช็คเลขนี้อีกครั้งว่าเป็น Bot ID ของคุณจริงๆ (ดูจาก URL หน้า Bot)
+                    // ถ้าไม่ใช่ ให้แก้เลขนี้ครับ
+                    bot_id: '7594663113673769013', 
+                },
+                componentProps: {
+                    title: 'ครูเคมี AI',
+                    layout: 'mobile',
+                },
+                auth: {
+                    type: 'token',
+                    // ใส่ Token ของคุณให้แล้วครับ
+                    token: 'pat_9OQnzv5nRp6G0f87KPk0BVZlVOyIj1SUYeLyFX21Z5tKxXgb6FPbD5TBCZ4RlKGC', 
+                    onRefreshToken: function () {
+                        return 'pat_9OQnzv5nRp6G0f87KPk0BVZlVOyIj1SUYeLyFX21Z5tKxXgb6FPbD5TBCZ4RlKGC'
+                    }
+                }
+            });
+        }
+
+        initCozeBot();
+    </script>
+</body>
+</html>
